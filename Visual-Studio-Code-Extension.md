@@ -15,6 +15,7 @@
 - サイドバーを自動で引っ込める VTools  
   https://marketplace.visualstudio.com/items?itemName=venryx.vscode-vtools  
   ディスプレイが16:9かつ左右にウィンドウを等分して表示するならこれ無いと画面が狭い  
+  `"vtools.autoHideSideBar": true,`
 
 ## Git ##
 
