@@ -19,18 +19,18 @@ Welcome to the Remote-Monitoring-System-H29 wiki!
 * [Storage API](Storage-API)
 
 # JavaScript
-## Google Chart Tools API
-* [折れ線グラフ](Google-Chart-Tools)
-
 ## 書き方
 * [書き方](JavaScript)
+
+## Google Chart Tools API
+* [折れ線グラフ](Google-Chart-Tools)
 
 ## jQuery
 * [いろいろ](jQuery)
 
 # Visual Studio Code
-* [おすすめ設定](VSCode-setting)
-* [おすすめ拡張機能](VSCode-ext)
-* [tasks.json](VSCode-tasks.json)
+* [おすすめ設定](Visual-Studio-Code-Setting)
+* [おすすめ拡張機能](Visual-Studio-Code-Extension)
+* [tasks.json](Visual-Studio-Code-tasks.json)
 
 [サイドバーを編集](https://github.com/tmpsys-sangitan/Remote-Monitoring-System-H29/wiki/_Sidebar/_edit)
