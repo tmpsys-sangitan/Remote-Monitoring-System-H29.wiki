@@ -40,3 +40,9 @@
 
 - Python向け基本機能 Python  
   https://marketplace.visualstudio.com/items?itemName=ms-python.python  
+
+## 参考 ##
+- VS Code上でHTTPリクエストを送信し、VS Code上でレスポンスを確認できる「REST Client」拡張の紹介 - Qiita  
+  https://qiita.com/toshi0607/items/c4440d3fbfa72eac840c  
+-   
+    
