@@ -4,6 +4,7 @@ Welcome to the Remote-Monitoring-System-H29 wiki!
 * [Gitって何？GitHubって何？](Git)
 
 ## ローカルリポジトリ
+* [Gitのインストール](Git-Install)
 * [初期設定](Git-Init)
 * [コミット](Git-Commit)
 * 
