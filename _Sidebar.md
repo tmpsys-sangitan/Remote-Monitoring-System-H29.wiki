@@ -1,6 +1,6 @@
 ## [Git](Git)
 ### ローカルリポジトリ
-* [Gitのインストール](Git-Install)
+* [インストール](Git-Install)
 * [初期設定](Git-Init)
 * [コミット](Git-Commit)
 ### リモートリポジトリ
