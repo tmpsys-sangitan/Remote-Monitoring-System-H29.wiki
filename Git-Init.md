@@ -8,10 +8,10 @@ git init
 ```
 
 3. ユーザー名とメールアドレスを設定  
-リポジトリごとにユーザとメールアドレスを変える場合のみ必要。
+初回のみ必須。
 ```
-git config --local user.name "サブアカウント"
-git config --local user.email "サブアカウントメールアドレス"
+git config --global user.name "サブアカウント"
+git config --global user.email "サブアカウントメールアドレス"
 ```
 
 4. 最初のコミット（空コミット）  
