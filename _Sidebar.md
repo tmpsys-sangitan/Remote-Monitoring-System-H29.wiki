@@ -9,8 +9,6 @@
 * [Issuses（問題）](Git-Issues)
 * [Pullreq（プルリクエスト）](Git-Pullreq)
 * [Release（リリース）](Git-release)
-### おすすめの使い方
-* [GitHub-flow](Git-GitHub-flow)
 
 ## Google Cloud Platform
 ### [Google Cloud SDK](Google-Cloud-SDK)
