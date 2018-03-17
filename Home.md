@@ -16,9 +16,6 @@
 * [Pull request（プルリクエスト）](Git-Pullreq)
 * [Release（リリース）](Git-release)
 
-### 使い方
-* [GitHub-flow](Git-GitHub-flow)
-
 
 ## Google Cloud Platform
 ### Google Cloud SDK
