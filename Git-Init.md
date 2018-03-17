@@ -19,3 +19,7 @@ git config --local user.email "サブアカウントメールアドレス"
 ```
 git commit --allow-empty -m "first commit"
 ```
+
+## 参考
+- 複数のgitアカウントを使い分ける - Qiita  
+  https://qiita.com/0084ken/items/f4a8b0fbff135a987fea
