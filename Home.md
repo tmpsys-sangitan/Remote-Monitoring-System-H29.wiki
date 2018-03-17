@@ -16,7 +16,7 @@
 * [Pull request（プルリクエスト）](Git-Pullreq)
 * [Release（リリース）](Git-release)
 
-### おすすめの使い方
+### 使い方
 * [GitHub-flow](Git-GitHub-flow)
 
 
