@@ -1,5 +1,9 @@
 #ブランチ
 ## ブランチって？
+> ![ブランチのイメージ](https://backlog.com/ja/git-tutorial/img/post/stepup/capture_stepup1_1_1.png)
+> 
+> [ブランチとは【ブランチ】 | サルでもわかるGit入門 〜バージョン管理を使いこなそう〜](https://backlog.com/ja/git-tutorial/stepup/stepup1_1.html)  より
+
 > ブランチとは
 > 作業履歴を枝分かれさせて記録していくためのもの。
 > 
