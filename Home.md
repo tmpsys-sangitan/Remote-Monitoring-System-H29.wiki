@@ -7,7 +7,7 @@
 * [Git及びGUIツールのインストール](Git-Install)
 * [初期設定](Git-Init)
 * [コミット](Git-Commit)
-* 
+* [ブランチ](Git-Branch)
 
 ### リモートリポジトリ
 * [サービスの比較](Git-Remote)
