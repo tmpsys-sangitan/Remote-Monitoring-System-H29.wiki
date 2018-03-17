@@ -20,6 +20,11 @@ git config --local user.email "サブアカウントメールアドレス"
 git commit --allow-empty -m "first commit"
 ```
 
+5. .gitignoreを書く  
+除外したいファイルの名前を書く。リポジトリに含めなくていいバイナリファイルとかセーブデータとかを除外するのに使う。  
+[gitignore.io](https://www.gitignore.io/)に開発環境を入力すると、ある程度自動生成できる。(例: Androidアプリなら"java android androidstudio")  
+
+
 ## 参考
 - 複数のgitアカウントを使い分ける - Qiita  
   https://qiita.com/0084ken/items/f4a8b0fbff135a987fea
