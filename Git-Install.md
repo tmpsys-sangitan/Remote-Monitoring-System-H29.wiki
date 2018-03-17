@@ -1,6 +1,7 @@
 # Gitのインストール
 
 ## Windowsの場合
+以下のページでインストールの手順が紹介されている。
 
-1. [Git for Windows 公式サイト](https://gitforwindows.org/)からダウンロードする。
-2. 
+- 私家版 Git For Windowsのインストール手順
+  https://opcdiary.net/?page_id=27065
