@@ -1,4 +1,4 @@
-# Welcome to the Remote-Monitoring-System-H29 wiki!
+# Welcome to the Remote-Monitoring-System wiki!
 
 ## Git
 * [Gitって何？GitHubって何？](Git)
