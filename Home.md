@@ -1,5 +1,24 @@
 Welcome to the Remote-Monitoring-System-H29 wiki!
 
+# Git
+* [Gitって何？GitHubって何？](Git)
+
+## ローカルリポジトリ
+* [初期設定](Git-Init)
+* [コミット](Git-Commit)
+* 
+
+## リモートリポジトリ
+* [サービスの比較](Git-Remote)
+* [アップロードorダウンロードする](Git-Sync)
+* [Issuses（問題）](Git-Issues)
+* [Pull request（プルリクエスト）](Git-Pullreq)
+* [Release（リリース）](Git-release)
+
+## おすすめの使い方
+* [GitHub-flow](Git-GitHub-flow)
+
+
 # Google Cloud Platform
 ## Google Cloud SDK
 * [インストール](Google-Cloud-SDK)
