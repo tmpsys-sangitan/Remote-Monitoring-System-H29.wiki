@@ -14,8 +14,8 @@
 
 ## Google Cloud Platform
 ### [Google Cloud SDK](Google-Cloud-SDK)
-* [app.yaml](app.yaml)
 ### Google App Engine
+* [app.yaml](app.yaml)
 * [cron.yaml](cron.yaml)
 * [index.yaml](Datastore-API)
 * [queue.yaml](Task-queue-API)
