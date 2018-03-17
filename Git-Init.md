@@ -27,4 +27,8 @@ git commit --allow-empty -m "first commit"
 
 ## 参考
 - 複数のgitアカウントを使い分ける - Qiita  
-  https://qiita.com/0084ken/items/f4a8b0fbff135a987fea
+  https://qiita.com/0084ken/items/f4a8b0fbff135a987fea  
+- .gitignoreの存在を我々は見過ごしてはならない。 - Qiita  
+  https://qiita.com/asonas/items/abdbf1208e832b5dd0eb  
+- Android Studio で .gitignore はどう書いとくのがいいのかー  
+  https://android.benigumo.com/20130621/android-studio-%E3%81%A7-gitignore-%E3%81%AF%E3%81%A9%E3%81%86%E6%9B%B8%E3%81%84%E3%81%A8%E3%81%8F%E3%81%AE%E3%81%8C%E3%81%84%E3%81%84%E3%81%AE%E3%81%8B%E3%83%BC/
