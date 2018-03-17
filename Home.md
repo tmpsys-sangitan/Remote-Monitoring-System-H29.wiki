@@ -5,6 +5,7 @@
 
 ### ローカルリポジトリ
 * [Git及びGUIツールのインストール](Git-Install)
+* [簡単な使い方](Git-How-To)
 * [初期設定](Git-Init)
 * [コミット](Git-Commit)
 * [ブランチ](Git-Branch)
