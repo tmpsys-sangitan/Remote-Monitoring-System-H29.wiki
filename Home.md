@@ -4,7 +4,7 @@
 * [Gitって何？GitHubって何？](Git)
 
 ### ローカルリポジトリ
-* [Gitのインストール](Git-Install)
+* [Git及びGUIツールのインストール](Git-Install)
 * [初期設定](Git-Init)
 * [コミット](Git-Commit)
 * 
