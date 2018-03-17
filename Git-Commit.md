@@ -23,6 +23,13 @@ git commit -m "コミットメッセージ"
 
 ## コミットの修正
 ### コミットメッセージを修正する
+多分GUIのが楽  
+- Gitのコミットメッセージを後から変更する方法をわかりやすく書いてみた | 株式会社グランフェアズ  
+  https://www.granfairs.com/blog/staff/git-commit-fix
 
-### コミットを取り消す
+
+### 直前のコミットを取り消す
+```
+git reset --hard HEAD^
+```
 
