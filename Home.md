@@ -1,4 +1,4 @@
-# Welcome to the Remote-Monitoring-System wiki!
+# Welcome to the RemoteMonitoringSystem wiki!
 
 ## Git
 * [Gitって何？GitHubって何？](Git)
