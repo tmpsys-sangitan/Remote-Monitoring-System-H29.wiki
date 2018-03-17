@@ -13,7 +13,7 @@
 * [GitHub-flow](Git-GitHub-flow)
 
 ## Google Cloud Platform
-###[Google Cloud SDK](Google-Cloud-SDK)
+### [Google Cloud SDK](Google-Cloud-SDK)
 * [app.yaml](app.yaml)
 ### Google App Engine
 * [cron.yaml](cron.yaml)
