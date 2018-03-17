@@ -8,7 +8,7 @@
 * [サービスの比較](Git-Remote)
 * [アップロードorダウンロードする](Git-Sync)
 * [Issuses（問題）](Git-Issues)
-* [Pull request（プルリクエスト）](Git-Pullreq)
+* [Pullreq（プルリクエスト）](Git-Pullreq)
 * [Release（リリース）](Git-release)
 
 * [GitHub-flow](Git-GitHub-flow)
