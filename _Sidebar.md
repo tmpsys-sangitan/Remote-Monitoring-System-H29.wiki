@@ -6,7 +6,7 @@
 * [コミット](Git-Commit)
 
 * [サービスの比較](Git-Remote)
-* [アップロードorダウンロードする](Git-Sync)
+* [アップロードorダウンロード](Git-Sync)
 * [Issuses（問題）](Git-Issues)
 * [Pullreq（プルリクエスト）](Git-Pullreq)
 * [Release（リリース）](Git-release)
