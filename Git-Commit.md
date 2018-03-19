@@ -33,3 +33,8 @@ git commit -m "コミットメッセージ"
 git reset --hard HEAD^
 ```
 
+
+##参考
+- Gitの最初のコミットは空コミットにしよう - Qiita  
+  https://qiita.com/NorsteinBekkler/items/b2418cd5e14a52189d19
+
