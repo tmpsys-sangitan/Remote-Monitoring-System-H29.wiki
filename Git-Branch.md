@@ -1,4 +1,4 @@
-#ブランチ
+# ブランチ
 ## ブランチって？
 > ![ブランチのイメージ](https://backlog.com/ja/git-tutorial/img/post/stepup/capture_stepup1_1_1.png)
 > 
@@ -52,14 +52,21 @@ git branch -D [ブランチ名]
 ```
 
 ## ブランチの使い方
+大きく分けて2つの使い方が提唱されている。別に従う必要もないので自分なりのやり方を見つけよう。  
+
 ### Git-flow
 複数人での開発に向いていると思う手法。  
 masterブランチからdevelopブランチ、developブランチから複数のfeatureブランチへと派生させて、featureで作業する。  
 ブランチが多くて手動だと面倒なので、プラグインによって管理する。詳しくは以下。  
 
 - [Git-flowって何？ - Qiita](https://qiita.com/KosukeSone/items/514dd24828b485c69a05)
+- [git-flow cheatsheet](http://danielkummer.github.io/git-flow-cheatsheet/index.ja_JP.html)
 
 ### GitHub-flow
 Git-flowってバージョンの概念が薄いWebアプリに向いてないよね？って感じで考えられた手法。  
 masterブランチから複数の作業ブランチへと派生させて、作業ブランチで作業する。  
-ブランチの管理は楽だけどブランチ名考えるのが面倒。私はいつもissuesの番号書いて誤魔化す。  
+ブランチの管理は楽だけどブランチ名考えるのが面倒。私はいつもissuesの番号書いて誤魔化す。
+これにpre-productionブランチやproductionブランチを追加したGitlab-flowという手法もあるらしい。  
+
+- [git flowとgithub flowとは？その違いは？ - Qiita](https://qiita.com/mint__/items/bfc58589b5b1e0a1856a)
+- [アプリ開発にはGitlab flowが合うと思います - Shoichi Matsuda's diary](http://shoma2da.hatenablog.com/entry/2015/11/04/233534)
