@@ -55,6 +55,7 @@ git branch -D [ブランチ名]
 大きく分けて2つの使い方が提唱されている。別に従う必要もないので自分なりのやり方を見つけよう。  
 
 ### Git-flow
+> <img src="http://nvie.com/img/git-model@2x.png" width="640px">
 複数人での開発に向いていると思う手法。  
 masterブランチからdevelopブランチ、developブランチから複数のfeatureブランチへと派生させて、featureで作業する。  
 ブランチが多くて手動だと面倒なので、プラグインによって管理する。詳しくは以下。  
@@ -63,6 +64,7 @@ masterブランチからdevelopブランチ、developブランチから複数の
 - [git-flow cheatsheet](http://danielkummer.github.io/git-flow-cheatsheet/index.ja_JP.html)
 
 ### GitHub-flow
+> <img src="http://cdn-ak.f.st-hatena.com/images/fotolife/s/shoma2da/20151104/20151104223339.png" width="640px">
 Git-flowってバージョンの概念が薄いWebアプリに向いてないよね？って感じで考えられた手法。  
 masterブランチから複数の作業ブランチへと派生させて、作業ブランチで作業する。  
 ブランチの管理は楽だけどブランチ名考えるのが面倒。私はいつもissuesの番号書いて誤魔化す。
