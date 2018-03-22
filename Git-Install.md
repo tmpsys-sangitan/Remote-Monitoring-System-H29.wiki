@@ -1,10 +1,9 @@
 # Git及びGUIツールのインストール
 ## Gitのインストール
 ### Windowsの場合
-以下のページでインストールの手順が紹介されている。
+困ったら全部デフォルトでOK。以下のページで詳細なインストールの手順が紹介されている。
 
-- 私家版 Git For Windowsのインストール手順  
-  https://opcdiary.net/?page_id=27065
+- [私家版 Git For Windowsのインストール手順](https://opcdiary.net/?page_id=27065)  
 
 ## GUIツールのインストール
 ### Visual Studio Code
